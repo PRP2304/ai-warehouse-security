@@ -1,6 +1,6 @@
 <?php
 // 1. Connect to the local SQLite database
-$db_path = 'C:\Users\91816\Desktop\guardrail_mcp\warehouse_system.db';
+$db_path = 'warehouse_system.db';
 $pdo = new PDO("sqlite:" . $db_path);
 $pdo->setAttribute(PDO::ATTR_ERRMODE, PDO::ERRMODE_EXCEPTION);
 
