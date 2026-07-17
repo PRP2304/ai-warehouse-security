@@ -5,7 +5,7 @@ from sklearn.ensemble import IsolationForest
 import warnings
 warnings.filterwarnings('ignore') # Hides sklearn version warnings
 
-db_path = r"C:\Users\91816\Desktop\guardrail_mcp\warehouse_system.db"
+db_path = r"warehouse_system.db"
 
 def run_watchdog():
     print("🐕 AI Watchdog started. Monitoring for new traffic every 5 seconds...\n")
