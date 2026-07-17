@@ -4,7 +4,7 @@ import time
 from datetime import datetime
 
 # Connect to the exact same database the PHP dashboard is reading
-db_path = r"C:\Users\91816\Desktop\guardrail_mcp\warehouse_system.db"
+db_path = r"warehouse_system.db"
 
 def inject_traffic(num_events=50):
     print(f"Connecting to database at {db_path}...")
