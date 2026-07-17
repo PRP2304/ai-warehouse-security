@@ -1,6 +1,6 @@
 import sqlite3
 
-db_path = r"C:\Users\91816\Desktop\guardrail_mcp\warehouse_system.db"
+db_path = r"warehouse_system.db"
 
 try:
     conn = sqlite3.connect(db_path)
